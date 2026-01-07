@@ -86,14 +86,14 @@ export default function HorizontalScroll() {
   return (
     <section
       ref={sectionRef}
-      className="relative md:py-20 py-8 overflow-hidden"
+      className="relative pt-0 pb-10 lg:pt-10 lg:pb-20 overflow-hidden"
     >
-      <div className="relative h-[250px] md:h-[600px]">
+      <div className="relative h-[250px] md:h-[500px] lg:h-[600px]">
           <div className="flex items-center justify-center h-full">
             {images.map((image, index) => (
               <div
                 key={index}
-                className="relative flex-shrink-0 w-[45%] md:w-[35%] h-[200px] md:h-[650px]"
+                className="relative flex-shrink-0 w-[45%] lg:w-[35%] h-[200px] md:h-[400px] lg:h-[650px]"
                 style={{
                   transform: getTransform(),
                   willChange: "transform",

@@ -8,16 +8,16 @@ export default function Footer() {
     <footer className="py-16 bg-[#fffbef] border-t border-[#d4cfc4]">
       <div className="maincontainer">
 
-        <div className="flex md:flex-row flex-col justify-between items-start md:gap-[80px] gap-[30px]">
+        <div className="flex lg:flex-row flex-col justify-between items-start md:gap-[80px] gap-[30px]">
           {/* Columns */}
-          <div className="grid grid-cols-2 md:grid-cols-2 lg:grid-cols-3 gap-4 lg:gap-8 md:mb-16 mb-3 flex-1">
+          <div className="w-full grid grid-cols-2 md:grid-cols-3 lg:grid-cols-3 gap-4 lg:gap-8 md:mb-16 mb-3 flex-1">
             {footerLinks.map((col) => (
               <FooterColumn key={col.title} {...col} />
             ))}
           </div>
 
           {/* Contact */}
-          <div className="max-w-[435px] flex-1 w-full">
+          <div className="max-w-[435px] flex-1 w-full mx-auto lg:mx-0">
             <div className="p-5 bg-white rounded-xl">
               <h3 className="text-lg font-bold mb-6" style={{ color: "var(--primary-green)" }}>
                 Time for a chat?

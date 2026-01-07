@@ -32,7 +32,7 @@ export default function Partners() {
               <img
                 src={partner.src}
                 alt={partner.alt}
-                className="h-auto max-w-[200px] w-auto object-contain hover:scale-105 transition-transform duration-300"
+                className="h-auto md:max-w-[200px] max-w-full w-auto object-contain hover:scale-105 transition-transform duration-300"
                 loading="lazy"
               />
             </div>

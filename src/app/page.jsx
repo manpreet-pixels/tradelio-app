@@ -15,7 +15,7 @@ export default function Home() {
       {/* ---Moving Image section--- */}
         <section className="px-6">
           <div className="mx-auto max-w-5xl">
-            <h2 className="mb-6 mt-10 text-dark text-center md:text-[64px] text-3xl font-bold">
+            <h2 className="mb-6 mt-10 text-dark text-center md:text-[56px] lg:text-[64px] text-3xl font-bold">
               What is Tradelios ?
             </h2>
             <p className="mx-auto max-w-[670px] text-center md:text-2xl text-[18px] text-dark font-medium">

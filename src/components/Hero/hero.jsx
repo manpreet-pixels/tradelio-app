@@ -2,7 +2,7 @@ export default function Hero({  }) {
   return (
     <section className="w-full py-8 px-6 sm:py-16 md:pt-20 md:pb-16">
       <div className="mx-auto max-w-[1070px] flex flex-col" data-aos="fade-up">
-        <h1 className="mx-auto text-center md:text-[64px] text-[34px] text-primary font-bold leading-tight">
+        <h1 className="mx-auto text-center md:text-[56px] lg:text-[64px] text-[34px] text-primary font-bold leading-tight">
             Tradelios is your guide to <span className="text-[#e1bc6e]">successful</span> and <span className="text-[#e1bc6e]">efficient</span> practice management.
         </h1>
 

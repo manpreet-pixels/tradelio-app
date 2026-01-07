@@ -10,9 +10,9 @@ export default function CTA({
   buttonHref = "#",
 }) {
   return (
-    <section className="md:py-16 py-8">
+    <section className="md:py-16 py-8 overflow-hidden">
       <div className="mx-auto max-w-6xl px-6">
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
           <div className="rounded-2xl overflow-hidden" data-aos="fade-right">
             <img
               src={imageSrc}

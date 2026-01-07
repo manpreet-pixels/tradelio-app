@@ -25,20 +25,20 @@ export default function Header() {
           </div>
           <div className="flex justify-end items-center w-full space-x-8">
             {/* Center: nav (desktop) */}
-            <nav className="hidden md:flex justify-center space-x-8 text-[#083827] font-medium">
-              <a href="#" className="hover:opacity-90">
+            <nav className="hidden lg:flex justify-center space-x-8 text-[#083827] font-medium">
+              <a href="#" className="hover:text-[#af531f]">
                 Welcome
               </a>
-              <a href="#" className="hover:opacity-90">
+              <a href="#" className="hover:text-[#af531f]">
                 concept
               </a>
-              <a href="#" className="hover:opacity-90">
+              <a href="#" className="hover:text-[#af531f]">
                 About Tradelios
               </a>
 
               {/* Service dropdown (hover) */}
               <div className="relative group">
-                <button aria-haspopup="true" className="flex items-center gap-1 text-[#083827] hover:opacity-90 focus:outline-none">
+                <button aria-haspopup="true" className="flex items-center gap-1 text-[#083827] hover:text-[#af531f] focus:outline-none">
                   <span>service</span>
                   <svg
                     className="w-3 h-3 text-[#083827]"
@@ -55,31 +55,31 @@ export default function Header() {
                 </button>
 
                 <div role="menu" aria-label="Services" className="absolute left-1/2 top-full mt-1 -translate-x-1/2 w-56 bg-[#053827] rounded-md shadow-lg py-4 opacity-0 translate-y-2 scale-95 group-hover:translate-y-0 group-hover:opacity-100 group-hover:scale-100 invisible group-hover:visible pointer-events-none group-hover:pointer-events-auto transform transition-all duration-200 ease-out z-50 group-focus-within:opacity-100 group-focus-within:visible group-focus-within:pointer-events-auto">
-                  <a href="#" className="block px-6 py-3 text-white font-medium hover:opacity-90">
+                  <a href="#" className="block px-6 py-3 text-white font-medium hover:text-[#af531f]">
                     Purchasing conditions
                   </a>
-                  <a href="#" className="block px-6 py-3 text-white font-medium hover:opacity-90">
+                  <a href="#" className="block px-6 py-3 text-white font-medium hover:text-[#af531f]">
                     Reporting
                   </a>
-                  <a href="#" className="block px-6 py-3 text-white font-medium hover:opacity-90">
+                  <a href="#" className="block px-6 py-3 text-white font-medium hover:text-[#af531f]">
                     Consulting
                   </a>
-                  <a href="#" className="block px-6 py-3 text-white font-medium hover:opacity-90">
+                  <a href="#" className="block px-6 py-3 text-white font-medium hover:text-[#af531f]">
                     Continuing education
                   </a>
-                  <a href="#" className="block px-6 py-3 text-white font-medium hover:opacity-90">
+                  <a href="#" className="block px-6 py-3 text-white font-medium hover:text-[#af531f]">
                     Smartemis
                   </a>
-                  <a href="#" className="block px-6 py-3 text-white font-medium hover:opacity-90">
+                  <a href="#" className="block px-6 py-3 text-white font-medium hover:text-[#af531f]">
                     All services
                   </a>
                 </div>
               </div>
 
-              <a href="#" className="hover:opacity-90">
+              <a href="#" className="hover:text-[#af531f]">
                 career
               </a>
-              <a href="#" className="hover:opacity-90">
+              <a href="#" className="hover:text-[#af531f]">
                 contact
               </a>
             </nav>
@@ -88,13 +88,13 @@ export default function Header() {
             <div className="flex items-center justify-end gap-4">
               <a
                 href="#calculate"
-                className="hidden md:inline-flex items-center mainbtn "
+                className="hidden lg:inline-flex items-center mainbtn "
               >
                 Calculate the advantages
               </a>
 
               {/* Mobile menu button */}
-              <button onClick={toggleMobile} aria-expanded={mobileOpen} aria-label="Toggle menu" className="md:hidden inline-flex items-center justify-center p-2 rounded-md text-[#083827]">
+              <button onClick={toggleMobile} aria-expanded={mobileOpen} aria-label="Toggle menu" className="lg:hidden inline-flex items-center justify-center p-2 rounded-md text-[#083827]">
                 {mobileOpen ? (
                   <svg className="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M6 18L18 6M6 6l12 12" />
@@ -111,7 +111,7 @@ export default function Header() {
       </div>
 
       {/* Mobile nav panel */}
-      <div className={`md:hidden bg-white border-t ${mobileOpen ? 'block' : 'hidden'}`}>
+      <div className={`lg:hidden bg-white border-t ${mobileOpen ? 'block' : 'hidden'}`}>
         <div className="px-4 pt-4 pb-6 space-y-2">
           <a href="#" className="block px-3 py-2 text-[#083827] font-medium rounded-md">Welcome</a>
           <a href="#" className="block px-3 py-2 text-[#083827] font-medium rounded-md">concept</a>

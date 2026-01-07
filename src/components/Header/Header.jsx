@@ -1,16 +1,25 @@
 "use client";
 
-import { useState } from 'react';
+import { useState, useEffect } from 'react';
 
 export default function Header() {
   const [mobileOpen, setMobileOpen] = useState(false);
   const [mobileServiceOpen, setMobileServiceOpen] = useState(false);
+  const [scrolled, setScrolled] = useState(false);
 
   const toggleMobile = () => setMobileOpen((s) => !s);
   const toggleMobileService = () => setMobileServiceOpen((s) => !s);
 
+  useEffect(() => {
+    const onScroll = () => setScrolled(window.scrollY > 10);
+    onScroll();
+    window.addEventListener('scroll', onScroll, { passive: true });
+    return () => window.removeEventListener('scroll', onScroll);
+  }, []);
+
   return (
-    <header className="bg-white">
+    <>
+      <header className={`fixed top-0 left-0 right-0 z-50 bg-white transition-all duration-300 ${scrolled ? 'shadow-md' : ''}`}>
       <div className="max-w-[1512px] mx-auto px-4">
         <div className="flex items-center justify-between h-20">
           {/* Left: logo */}
@@ -140,6 +149,10 @@ export default function Header() {
           <a href="#calculate" className="block mt-2 px-3 py-2 bg-[#053827] text-white rounded-md text-center">Calculate the advantages</a>
         </div>
       </div>
-    </header>
+      </header>
+
+      {/* spacer to prevent content jump when header is fixed */}
+      <div className="h-20" aria-hidden="true" />
+    </>
   );
 }

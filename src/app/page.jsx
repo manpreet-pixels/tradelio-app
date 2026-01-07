@@ -15,10 +15,10 @@ export default function Home() {
       {/* ---Moving Image section--- */}
         <section className="px-6">
           <div className="mx-auto max-w-5xl">
-            <h2 className="mb-6 mt-10 text-dark text-center md:text-[56px] lg:text-[64px] text-3xl font-bold">
+            <h2 className="mb-6 mt-10 text-dark text-center md:text-[56px] lg:text-[64px] text-3xl font-bold" data-aos="fade-up">
               What is Tradelios ?
             </h2>
-            <p className="mx-auto max-w-[670px] text-center md:text-2xl text-[18px] text-dark font-medium">
+            <p className="mx-auto max-w-[670px] text-center md:text-2xl text-[18px] text-dark font-medium" data-aos="fade-up" data-aos-delay="100">
               Tradelios is the sister company of<span className="text-[#af531f]"> Smartemis</span> and supports both
               Smartemis practices and external practices in their daily
               operations. With tailored purchasing solutions for

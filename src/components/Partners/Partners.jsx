@@ -21,12 +21,12 @@ export default function Partners() {
     <section className="md:py-16 py-10">
       <div className="maincontainer">
         {/* Title */}
-        <h2 className="mb-8 text-center text-3xl font-bold md:text-[46px]">
+        <h2 className="mb-8 text-center text-3xl font-bold md:text-[46px]" data-aos="fade-up">
           Our industry partners
         </h2>
 
         {/* Grid */}
-        <div className="grid grid-cols-2 gap-8 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-4">
+        <div className="grid grid-cols-2 gap-8 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-4" data-aos="fade-up" data-aos-delay="100">
           {PARTNERS.map((partner, index) => (
             <div key={index} className="flex items-center justify-center p-4">
               <img
